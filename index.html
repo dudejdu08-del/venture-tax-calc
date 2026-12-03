@@ -324,7 +324,7 @@ function App() {
         <section className="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200/80 space-y-3">
           <h3 className="text-sm font-bold text-slate-900 mb-2">자주 묻는 질문 (FAQ)</h3>
           {[
-            { q: "환급 세금은 정확히 언제, 어떻게 돌려받나요?", a: "올해 투자하신 금액은 발급된 중기부 투자확인서를 통해 다음 해 5월 종합소득세 신고 시(직장인의 경우 연말정산 시) 즉시 반영됩니다. 기납부하신 소득세에서 환급액만큼 본인 명의 계좌로 직접 현금 입금됩니다." },
+            { q: "세금 혜택은 언제, 어떻게 받나요?", a: "투자확인서를 제출하시면 소득공제로 반영되어 내야 할 세금 자체가 줄어드는 절세 구조입니다. 소득 형태에 따라 반영 시기가 다릅니다.\n\n• 직장인: 1~2월 연말정산 때 제출 → 보통 2~3월 급여에 환급 반영\n• 봉직의: 병원 연말정산 때 제출하지 않으셨다면 5월 종합소득세 신고로 직접 반영 → 6월 중 환급 입금\n• 원장님(일반): 5월 종합소득세 신고 때 납부세액 감소 (환급분은 6월 중 입금)\n• 원장님(성실신고 대상, 매출 5억 이상): 6월 신고 때 납부세액 감소 (환급분은 7월 중 입금)" },
             { q: "3년 동안 원금은 어떻게 안전하게 보호되나요?", a: "주가 변동에 노출되는 일반 보통주 투자가 아닙니다. 만기 시 원금 상환 권리가 법적으로 보장되는 전환사채(CB) 구조로 진행되어 채권의 확정적인 안정성을 우선 확보합니다. 여기에 소득공제를 통한 즉각적인 확정 수익과 향후 기업 성장에 따른 가치 상승 혜택을 동시에 누릴 수 있는 하이브리드 금융 구조입니다." },
             { q: "소득공제 한도에 걸리지는 않나요?", a: "조세특례제한법에 따라 벤처투자 소득공제는 본인 해당 연도 종합소득금액의 최대 50%까지 인정됩니다. 연 소득 1억 원이신 경우 최대 5,000만 원까지 공제 대상이 되므로 고소득자일수록 대부분 한도 안에서 절세 효과를 누리실 수 있습니다." }
           ].map((item, idx) => (
@@ -334,7 +334,7 @@ function App() {
                 <ChevronDown className={`w-4 h-4 text-slate-400 shrink-0 transition-transform ${openFaq === idx ? 'rotate-180 text-emerald-600' : ''}`} />
               </button>
               {openFaq === idx && (
-                <div className="px-4 pb-4 pt-1 text-xs text-slate-600 leading-relaxed border-t border-slate-100/80 bg-white">{item.a}</div>
+                <div className="px-4 pb-4 pt-1 text-xs text-slate-600 leading-relaxed whitespace-pre-line border-t border-slate-100/80 bg-white">{item.a}</div>
               )}
             </div>
           ))}
